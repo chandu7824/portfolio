@@ -1,0 +1,60 @@
+{
+  "name": "M. Muni Chandra Goud",
+  "role": "Full Stack Developer (MERN)",
+  "location": "Andhra Pradesh, India",
+  "email": "chandum7824@gmail.com",
+  "phone": "+91 76718 89003",
+  "github": "https://github.com/chandu7824",
+  "linkedin": "https://www.linkedin.com/in/chandum7824",
+  "terminal": [
+    { "cmd": "whoami", "out": "Muni Chandra Goud, full stack developer (MERN)" },
+    { "cmd": "cat stack.txt", "out": "React, Node.js, Express, MongoDB, Google Gemini AI" },
+    { "cmd": "ls projects/", "out": "ai-green-advisor  rightknow  foodsaver  reverse-todo" }
+  ],
+  "about": [
+    "I build MERN applications end to end: React interfaces, Express REST APIs, MongoDB schemas and JWT authentication, with AI features such as Google Gemini and OCR wired into the backend.",
+    "I recently completed a Full Stack Developer internship at SmartBridge, where I shipped AI-augmented applications, fixed a security gap in a JWT login flow, and helped 1,000+ trainees with their MERN doubts. I hold the MongoDB Associate Developer certificate and I'm looking for a full-stack or MERN developer role."
+  ],
+  "experience": [
+    { "title": "Full Stack Developer Intern", "org": "SmartBridge, on-site", "period": "Mar 2026 to Jul 2026",
+      "points": [
+        "Mentored 1,000+ students in SmartBridge's training program, resolving technical doubts in full-stack (MERN) development.",
+        "Delivered AI-augmented projects end to end: React UI, Express REST APIs, MongoDB schema design and AI service integration.",
+        "Fixed a gap in an existing JWT authentication system by adding refresh tokens, which removed forced re-logins and improved session security.",
+        "Integrated Google Gemini AI into Node.js/Express APIs for document analysis and content generation.",
+        "Worked in Git/GitHub branches, pull requests and code reviews with the engineering team."
+      ] }
+  ],
+  "projects": [
+    { "name": "AI Green Advisor", "file": "ai-green-advisor", "featured": true, "repo": "https://github.com/chandu7824/AI_Green",
+      "desc": "A carbon footprint tracker with dashboards for emission trends and category-wise breakdowns. Google Gemini AI turns a user's activity data into personalized recommendations for eco-friendly habits.",
+      "stack": ["React.js", "Node.js", "Express", "MongoDB", "Gemini AI", "JWT"] },
+    { "name": "RightKnow", "file": "rightknow", "featured": true, "repo": "https://github.com/chandu7824/RightKnow",
+      "desc": "A legal assistance platform. Uploaded documents go through OCR, then Gemini AI writes a plain-language summary, classifies the case type and flags urgency. Google Maps finds nearby legal aid and NGOs.",
+      "stack": ["React.js", "Node.js", "Express", "MongoDB", "Gemini AI", "OCR", "Google Maps API", "Cloudinary", "Nodemailer"] },
+    { "name": "FoodSaver", "file": "foodsaver", "featured": true, "repo": "https://github.com/chandu7824/foodsaver",
+      "desc": "Reduces food waste by helping users manage surplus food and share available food with others.",
+      "stack": ["React.js", "Node.js", "Express", "MongoDB"] },
+    { "name": "Reverse To-Do", "file": "reverse-todo", "featured": true, "repo": "https://github.com/chandu7824/reverseToDo",
+      "desc": "A productivity app that prioritizes pending tasks, tracks progress and manages deadlines.",
+      "stack": ["React.js", "Node.js", "Express", "MongoDB"] }
+  ],
+  "skills": {
+    "frontend": ["React.js", "JavaScript (ES6+)", "Tailwind CSS", "HTML5", "CSS3", "React Hooks"],
+    "backend": ["Node.js", "Express.js", "REST APIs", "JWT auth", "MVC"],
+    "databases": ["MongoDB", "MongoDB Atlas", "PostgreSQL"],
+    "ai": ["Google Gemini AI", "OCR", "Prompt engineering"],
+    "tools": ["Git", "GitHub", "Postman", "Cloudinary", "Linux CLI"],
+    "languages": ["JavaScript", "C++", "Java", "C#"],
+    "fundamentals": [
+                      "Computer Networks (TCP/IP, DNS, HTTP/HTTPS)",
+                      "Operating Systems (processes, threads, memory management, file systems)",
+                      "Linux fundamentals (command line)"
+                    ]
+  },
+  "education": [
+    { "title": "Master of Computer Applications", "org": "Sri Venkateswara University, Tirupati", "period": "2024 to 2026", "note": "CGPA 7.0" },
+    { "title": "B.Com (Computer Applications)", "org": "Vikram Degree College", "period": "2021 to 2024", "note": "CGPA 9.02" }
+  ],
+  "certs": ["MongoDB Associate Developer Certificate, MongoDB University", "Hack With India Hackathon participant, Devnovate (2025)"]
+}
