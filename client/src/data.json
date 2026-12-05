@@ -28,7 +28,7 @@
   "projects": [
     { "name": "AI Green Advisor", "file": "ai-green-advisor", "featured": true, "repo": "https://github.com/chandu7824/AI_Green",
       "desc": "A carbon footprint tracker with dashboards for emission trends and category-wise breakdowns. Google Gemini AI turns a user's activity data into personalized recommendations for eco-friendly habits.",
-      "stack": ["React.js", "Node.js", "Express", "MongoDB", "Gemini AI", "JWT"] },
+      "stack": ["React.js", "Node.js", "Express", "MongoDB", "Gemini AI", "JWT"], "live link": "ai-green-1.vercel.app"},
     { "name": "RightKnow", "file": "rightknow", "featured": true, "repo": "https://github.com/chandu7824/RightKnow",
       "desc": "A legal assistance platform. Uploaded documents go through OCR, then Gemini AI writes a plain-language summary, classifies the case type and flags urgency. Google Maps finds nearby legal aid and NGOs.",
       "stack": ["React.js", "Node.js", "Express", "MongoDB", "Gemini AI", "OCR", "Google Maps API", "Cloudinary", "Nodemailer"] },
