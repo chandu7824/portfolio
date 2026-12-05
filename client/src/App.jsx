@@ -105,6 +105,7 @@ export default function App() {
                   <p>{p.desc}</p>
                   <ul className="tags">{p.stack.map((s) => <li key={s}>{s}</li>)}</ul>
                   {p.repo && <a className="link" href={p.repo} target="_blank" rel="noreferrer">View source on GitHub</a>}
+                  {p.live_link && <a className="link" href={p.live_link} target="_blank" rel="noreferrer">Live Link</a>}
                 </div>
               </article>
             ))}
