@@ -27,7 +27,7 @@ a{color:var(--b)}a:focus-visible,button:focus-visible{outline:2px solid var(--a)
 .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}.proj.big{grid-column:span 2}
 .proj{transition:border-color .2s}.proj:hover{border-color:var(--a)}.pad{padding:1.2rem 1.4rem}.pad h3{margin:0 0 .6rem}.pad p{max-width:70ch;margin:0 0 1rem}
 .tags,.plain{list-style:none;padding:0}.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem;font-size:.76rem}
-.tags li{border:1px solid var(--line);padding:.15rem .55rem;border-radius:4px;color:var(--b)}.link{font-size:.9rem}
+.tags li{border:1px solid var(--line);padding:.15rem .55rem;border-radius:4px;color:var(--b)}.link{font-size:.9rem; margin-right: 1.4rem;}
 .skills{display:grid;gap:.7rem;margin:0}.skills div{display:grid;grid-template-columns:120px 1fr;gap:1rem}.skills dt{color:var(--a)}.skills dd{margin:0}
 .h3{font-size:1rem;margin:2rem 0 .6rem}.edu{margin:.3rem 0}.plain{margin:0}
 .contact{display:flex;flex-wrap:wrap;gap:.6rem 1.8rem}.foot{padding:2rem 0;font-size:.82rem;border-top:1px solid var(--line)}
